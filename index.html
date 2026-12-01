@@ -2410,13 +2410,13 @@ html.kz-motion .rv.in { opacity: 1; transform: none; transition: opacity 0.6s cu
       <div class="sec-head-plate">
         <div class="coord-bar">
           <span><b>ACT 05 // 07</b> · <span data-i18n="k226">Khác biệt cốt lõi</span> — <span data-i18n="k225">Lớp dữ liệu phía sau AURORA</span></span>
-          <span>FRED · CFTC COT · SPDR GOLD · 252D Z-SCORE</span>
+          <span>FRED · CFTC COT · SPDR GOLD · CBOE · 252D Z-SCORE</span>
         </div>
 
         <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap">
           <div>
             <h2 class="sec-title" data-i18n="k189" id="moat-title">Vì sao AURORA cần thêm một lớp dữ liệu vĩ mô?</h2>
-            <p class="sec-intro" data-i18n="k190">Chỉ báo trên TradingView chỉ thấy những gì có trên biểu đồ giá. KenvinZone đang xây dựng Market Bias Platform, một hệ thống riêng thu thập dữ liệu vĩ mô và vị thế dòng tiền lớn mỗi ngày, để bạn biết bối cảnh trước khi vào lệnh.</p>
+            <p class="sec-intro" data-i18n="k190">Chỉ báo trên TradingView chỉ thấy những gì có trên biểu đồ giá. Market Bias Platform đã vận hành tại bias.kenvinzone.com: mỗi ngày tự thu thập dữ liệu vĩ mô và vị thế dòng tiền lớn, chấm điểm Bias để bạn biết bối cảnh trước khi vào lệnh.</p>
           </div>
           <a class="btn ghost sm" data-i18n="k191" data-mbp-cta="" href="https://t.me/kenvinhoang" rel="noopener" target="_blank">Nhận thông báo khi ra mắt</a>
         </div>
@@ -2444,9 +2444,9 @@ html.kz-motion .rv.in { opacity: 1; transform: none; transition: opacity 0.6s cu
             <h3 data-i18n="k203" style="margin:0;color:var(--gold)">Market Bias Platform</h3>
             <span class="st dev" data-i18n="k223" data-mbp-status="">Sắp ra mắt</span>
           </div>
-          <p data-i18n="k204" style="margin:0;color:var(--text2);font-size:14.5px">AURORA lo phần thực thi trên biểu đồ. Market Bias Platform bổ sung bối cảnh: chấm điểm Bias cho Vàng, Nasdaq và S&amp;P 500 từ 8 nhóm dữ liệu vĩ mô.</p>
+          <p data-i18n="k204" style="margin:0;color:var(--text2);font-size:14.5px">AURORA lo phần thực thi trên biểu đồ. Market Bias Platform bổ sung bối cảnh: điểm Bias Tuần và Ngày cho Vàng, Nasdaq và S&amp;P 500 trên thang −100 → +100, kèm biên Gamma (Put Wall, Call Wall, Gamma Flip) và gợi ý hành động mỗi ngày.</p>
           <ul>
-            <li><span aria-hidden="true" class="good-i">✓</span><div><strong data-i18n="k205">Dữ liệu từ nguồn chính thức:</strong> <span data-i18n="k206">FRED (Fed St. Louis), báo cáo CFTC COT và số liệu lưu ký vàng của SPDR Gold Trust.</span></div></li>
+            <li><span aria-hidden="true" class="good-i">✓</span><div><strong data-i18n="k205">Dữ liệu từ nguồn chính thức:</strong> <span data-i18n="k206">FRED (Fed St. Louis), báo cáo CFTC COT, số liệu lưu ký vàng của SPDR Gold Trust và dữ liệu CBOE.</span></div></li>
             <li><span aria-hidden="true" class="good-i">✓</span><div><strong data-i18n="k207">Điểm số bằng toán học:</strong> <span data-i18n="k208">Mỗi chỉ báo được chuẩn hóa Z-score theo 252 phiên. AI chỉ viết phần diễn giải, không tham gia chấm điểm.</span></div></li>
             <li><span aria-hidden="true" class="good-i">✓</span><div><strong data-i18n="k209">Quy trình đề xuất:</strong> <span data-i18n="k210">Xem điểm Bias trước khi vào lệnh theo AURORA và ưu tiên setup cùng chiều Bias. AURORA hiện chưa tự đọc điểm Bias; phần tích hợp đang được nghiên cứu.</span></div></li>
             <li><span aria-hidden="true" class="good-i">✓</span><div><strong data-i18n="k211">Minh bạch về giới hạn:</strong> <span data-i18n="k212">Bias là bối cảnh, không phải tín hiệu vào lệnh. Hiệu quả khi kết hợp với AURORA đang được kiểm chứng trên dữ liệu lịch sử trước khi công bố.</span></div></li>
@@ -2804,7 +2804,7 @@ document.querySelectorAll('a[href^="http"]').forEach(a => {
 });
 
 /* 2. Market Bias Platform Launch Switch */
-const MBP_LIVE = false;
+const MBP_LIVE = true;
 if (MBP_LIVE) {
   document.querySelectorAll('[data-mbp-link]').forEach(a => { a.href = LINKS.marketBias; });
   document.querySelectorAll('[data-mbp-status]').forEach(sp => { sp.className = 'st on'; sp.dataset.i18n = 'k32'; sp.textContent = 'Đang vận hành'; });
@@ -3066,7 +3066,7 @@ const I18N_EN = {
  "k181": "AURORA for Forex", "k182": "AURORA for CFDs", "k183": "AURORA for Crypto",
  "k184": "Real interface", "k185": "Desktop", "k186": "Mobile", "k187": "Quant Engine",
  "k189": "Why does AURORA need a macro data layer?",
- "k190": "Indicators on TradingView only see what is on the price chart. KenvinZone is building the Market Bias Platform, a separate system that collects macro data and large-player positioning every day, so you know the context before you trade.",
+ "k190": "A TradingView indicator only sees what is on the price chart. Market Bias Platform is now live at bias.kenvinzone.com: every day it collects macro data and large-player positioning and scores the Bias, so you know the backdrop before you trade.",
  "k191": "Get notified at launch", "k192": "Chart-only indicators",
  "k193": "Most indicators, free or paid, only use the price and volume shown on the chart.",
  "k194": "No view of liquidity:", "k195": "They cannot see whether the Fed is adding or draining liquidity, or where real yields are heading.",
@@ -3074,8 +3074,8 @@ const I18N_EN = {
  "k198": "Hard to verify:", "k199": "Many tools do not disclose their inputs, so you cannot tell what a signal is based on.",
  "k200": "Broker volume:", "k201": "Forex/CFD broker tick volume does not reflect real exchange-traded volume.",
  "k202": "The KenvinZone approach", "k203": "Market Bias Platform",
- "k204": "AURORA handles execution on the chart. The Market Bias Platform adds context: Bias scores for Gold, Nasdaq and the S&amp;P 500 from 8 groups of macro data.",
- "k205": "Official data sources:", "k206": "FRED (St. Louis Fed), CFTC COT reports and gold holdings published by SPDR Gold Trust.",
+ "k204": "AURORA handles execution on the chart. Market Bias Platform adds the backdrop: Weekly and Daily Bias scores for Gold, Nasdaq and the S&amp;P 500 on a −100 → +100 scale, plus Gamma levels (Put Wall, Call Wall, Gamma Flip) and a daily action playbook.",
+ "k205": "Official data sources:", "k206": "FRED (St. Louis Fed), CFTC COT reports, SPDR Gold Trust holdings and CBOE data.",
  "k207": "Scores computed by math:", "k208": "Each indicator is normalised with a 252-session Z-score. AI only writes the commentary and never takes part in scoring.",
  "k209": "Suggested workflow:", "k210": "Check the Bias score before taking an AURORA setup and favour setups in the same direction. AURORA does not read the Bias score yet; integration is being researched.",
  "k211": "Clear about limits:", "k212": "Bias is context, not an entry signal. Its effect when combined with AURORA is being tested on historical data before any results are published.",
