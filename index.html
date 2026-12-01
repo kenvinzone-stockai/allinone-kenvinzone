@@ -1908,6 +1908,7 @@ html.kz-motion .rv.in { opacity: 1; transform: none; transition: opacity 0.6s cu
   .rv { opacity: 1 !important; transform: none !important; }
 }
 </style>
+<link href="assets/kz-showcase.css?v=1" rel="stylesheet"/>
 </head>
 <body>
 <canvas aria-hidden="true" id="webgl-monolith"></canvas>
@@ -1928,7 +1929,7 @@ html.kz-motion .rv.in { opacity: 1; transform: none; transition: opacity 0.6s cu
     <nav aria-label="Menu chính" class="main-nav" data-i18n-aria="Main menu" id="nav">
       <a data-i18n="k0" href="#cach-hoat-dong">Giải pháp</a>
       <a data-i18n="k1" href="#thi-truong">Thị trường</a>
-      <a href="#aurora">AURORA</a>
+      <a href="#aurora" data-i18n="p_nav">Chỉ báo</a>
       <a data-i18n="k187" href="#ha-tang-dinh-luong">Hạ tầng Quant</a>
       <a href="#intelligence">Intelligence</a>
       <a href="#labs">Labs</a>
@@ -2316,57 +2317,89 @@ html.kz-motion .rv.in { opacity: 1; transform: none; transition: opacity 0.6s cu
     <div class="wrap">
       <div class="sec-head-plate">
         <div class="coord-bar">
-          <span><b>ACT 04 // 07</b> · TRADINGVIEW FLAGSHIP ARCHITECTURE</span>
-          <span>STANDARD · PRO (FLAGSHIP) · ELITE</span>
+          <span><b>ACT 04 // 07</b> · TRADINGVIEW INDICATOR SUITE</span>
+          <span>STANDARD · PRO · BABYBUMP · ULTIMATE · ELITE</span>
         </div>
-        <h2 class="sec-title" data-i18n="k63" id="au-title">AURORA, khung giao dịch nhiều lớp trên TradingView</h2>
-        <p class="sec-intro" data-i18n="k64">AURORA chuyển bối cảnh thị trường thành quyết định giao dịch có cấu trúc: xác định xu hướng, phát hiện setup, chấm chất lượng và vẽ kế hoạch lệnh. Bảng thống kê tích hợp giúp bạn tự kiểm chứng trên chính mã mình giao dịch.</p>
+        <h2 class="sec-title" id="au-title" data-i18n="p_title">Bộ chỉ báo KenvinZone trên TradingView</h2>
+        <p class="sec-intro" data-i18n="p_intro">Bốn chỉ báo Invite-only cho bốn cách giao dịch: theo xu hướng, theo cấu trúc SMC, scalping nhồi lệnh, hoặc hợp nhất tất cả trong một script. Mỗi tín hiệu đi kèm kế hoạch lệnh, và bảng thống kê tích hợp giúp bạn tự kiểm chứng trên chính mã mình giao dịch.</p>
       </div>
-
-      <div class="tiers-bento">
-        <article class="tier-card">
-          <div>
-            <div class="tier-head"><span class="tier-name">AURORA Standard</span><span class="st on" data-i18n="k32">Đang vận hành</span></div>
-            <p class="for" data-i18n="k65">Dành cho trader giao dịch hằng ngày</p>
-            <ul>
-              <li data-i18n="k66">Khung xu hướng lõi</li>
-              <li data-i18n="k67">Tín hiệu BREAK và SUNNY</li>
-              <li data-i18n="k68">Đồng thuận đa khung thời gian và khối lượng</li>
-              <li data-i18n="k69">Kế hoạch lệnh có điểm vào, dừng lỗ và chốt lời</li>
-            </ul>
+      <div class="suite-grid">
+        <article class="suite-card " id="sp-standard">
+          <div class="suite-top">
+            <h3 class="suite-name">AURORA Standard<small>TRADINGVIEW · INVITE-ONLY</small></h3>
+            <span class="st on" data-i18n="p_s_st">Đang vận hành</span>
           </div>
-          <a class="btn ghost" data-i18n="k30" data-link="aurora" href="https://aurora.kenvinzone.com/">Xem bản Standard</a>
-        </article>
-
-        <article class="tier-card pro">
-          <div>
-            <div class="tier-head"><span class="tier-name" style="color:var(--gold)">AURORA Pro</span><span class="st on" data-i18n="k70">Bản chủ lực hiện tại</span></div>
-            <p class="for" data-i18n="k71">Dành cho trader có kinh nghiệm</p>
-            <ul>
-              <li data-i18n="k72">Toàn bộ tính năng của bản Standard</li>
-              <li data-i18n="k73">Điểm chất lượng cho từng setup</li>
-              <li data-i18n="k74">Setup cấu trúc thị trường (SMC) theo quy tắc</li>
-              <li data-i18n="k75">Bối cảnh thanh khoản và dòng tiền được giữ thành lớp riêng, kiểm chứng được</li>
-              <li data-i18n="k76">Quản lý lệnh nâng cao và thống kê phục vụ nghiên cứu</li>
-            </ul>
+          <p class="for" data-i18n="p_s_for">Cho trader giao dịch hằng ngày, mới bắt đầu giao dịch có hệ thống</p>
+          <figure class="kzs-wrap kzs-aurora"><div class="kzs-fig" data-show="standard" aria-label="AURORA Standard"></div><figcaption data-i18n="p_s_cap">1st BREAK BUY: nến tô vàng, khung kế hoạch vẽ khi nến đóng, chạm TP1 rồi TP2 là +1.5R.</figcaption></figure>
+          <ul>
+            <li data-i18n="p_s_1">Đường Kenvin Super Trailing và mây Kenvin xác định xu hướng</li>
+            <li data-i18n="p_s_2">Setup 1st / 2nd BREAK và SUNNY, thêm tín hiệu Smart hạng A, B</li>
+            <li data-i18n="p_s_3">Kế hoạch lệnh vẽ sẵn: Entry, F-SL, TP1, TP2</li>
+            <li data-i18n="p_s_4">Pullback Entry cho nến Break dài, Dashboard thống kê theo R</li>
+          </ul>
+          <div class="suite-cta">
+            <a class="btn ghost" data-link="aurora" href="#" data-i18n="p_s_c1">Xem bản Standard</a>
+            <a class="btn ghost" data-link="auroraGuide" href="#" data-i18n="p_s_c2">Hướng dẫn</a>
           </div>
-          <a class="btn gold" data-i18n="k3" data-link="auroraPro" href="https://aurora.kenvinzone.com/pro/">Khám phá AURORA Pro</a>
         </article>
-
-        <article class="tier-card">
-          <div>
-            <div class="tier-head"><span class="tier-name">AURORA Elite</span><span class="st dev" data-i18n="k48">Đang phát triển</span></div>
-            <p class="for" data-i18n="k77">Dành cho trader Futures và Order Flow chuyên sâu</p>
-            <ul>
-              <li data-i18n="k78">Footprint gốc trên TradingView khi dữ liệu hỗ trợ</li>
-              <li data-i18n="k79">Khối lượng mua bán chủ động, Delta và Imbalance</li>
-              <li data-i18n="k80">POC và Value Area</li>
-              <li data-i18n="k81">Xác nhận dòng lệnh cho từng setup</li>
-            </ul>
-            <p class="note" data-i18n="k82">Có thể cần gói TradingView Premium / Ultimate và dữ liệu Futures phù hợp.</p>
+        <article class="suite-card pro" id="sp-pro">
+          <div class="suite-top">
+            <h3 class="suite-name">AURORA Pro<small>TRADINGVIEW · INVITE-ONLY</small></h3>
+            <span class="st on" data-i18n="p_p_st">Bản chủ lực</span>
           </div>
-          <a class="btn ghost" data-i18n="k83" data-link="telegram" href="https://t.me/kenvinhoang" rel="noopener" target="_blank">Đăng ký danh sách chờ</a>
+          <p class="for" data-i18n="p_p_for">Cho trader có kinh nghiệm và tài khoản quỹ</p>
+          <figure class="kzs-wrap kzs-aurora"><div class="kzs-fig" data-show="pro" aria-label="AURORA Pro"></div><figcaption data-i18n="p_p_cap">Cú 1st Break có quét thanh khoản (💎), sau đó giá hồi về vùng FVG và phát 🔁 SMC RETEST.</figcaption></figure>
+          <ul>
+            <li data-i18n="p_p_1">Toàn bộ Standard, thêm 3 setup SMC thuận xu hướng: RETEST, SWEEP + MSS, IFVG</li>
+            <li data-i18n="p_p_2">Chấm điểm nhiều tầng: Base Score, Setup Quality, Tier 3 dòng tiền</li>
+            <li data-i18n="p_p_3">Market Preset × Trading Style × Entry Filter Profile, Runner 25% sau TP2</li>
+            <li data-i18n="p_p_4">Strategy Validator để kiểm chứng kết quả sau phí</li>
+          </ul>
+          <div class="suite-cta">
+            <a class="btn gold" data-link="auroraPro" href="#" data-i18n="p_p_c1">Khám phá AURORA Pro</a>
+            <a class="btn ghost" data-link="auroraProGuide" href="#" data-i18n="p_p_c2">Hướng dẫn</a>
+          </div>
         </article>
+        <article class="suite-card bb" id="sp-babybump">
+          <div class="suite-top">
+            <h3 class="suite-name">BABYBUMP1234 CLOUD<small>SCALPER · PROP FIRM · FUTURES</small></h3>
+            <span class="st on" data-i18n="p_b_st">Đang vận hành</span>
+          </div>
+          <p class="for" data-i18n="p_b_for">Cho scalper, trader Prop Firm và Futures</p>
+          <figure class="kzs-wrap kzs-bb"><div class="kzs-fig" data-show="babybump" aria-label="BABYBUMP1234 CLOUD"></div><figcaption data-i18n="p_b_cap">Vùng bão xám khóa tín hiệu (⛔). Khi trời quang: B1, B2·3 rồi BUY nhồi lệnh; ✕ là thoát theo Guard line.</figcaption></figure>
+          <ul>
+            <li data-i18n="p_b_1">Mây Kumo giữa 2 đường Trailing: vùng bão ⛈ khóa mọi tín hiệu khi đi ngang</li>
+            <li data-i18n="p_b_2">4 Setup nhồi lệnh theo xu hướng (DUAL-1234), mỗi Setup một lệnh</li>
+            <li data-i18n="p_b_3">Guard line T-SL2: thoát sớm ✕ khi nến đóng cắt ngược</li>
+            <li data-i18n="p_b_4">TP1 chốt 60% tại 1R rồi dời SL về hòa vốn</li>
+          </ul>
+          <div class="suite-cta">
+            <a class="btn ghost" data-link="babybump" href="#" data-i18n="p_b_c1">Xem BABYBUMP</a>
+            <a class="btn ghost" data-link="babybumpGuide" href="#" data-i18n="p_b_c2">Hướng dẫn</a>
+          </div>
+        </article>
+        <article class="suite-card ult" id="sp-ultimate">
+          <div class="suite-top">
+            <h3 class="suite-name">👑 AURORA × BABYBUMP ULTIMATE<small>1 SCRIPT = 2 HỆ THỐNG</small></h3>
+            <span class="st on" data-i18n="p_u_st">Bản hợp nhất</span>
+          </div>
+          <p class="for" data-i18n="p_u_for">Cho trader muốn cả giao dịch xu hướng lẫn scalping trên một chỉ báo</p>
+          <figure class="kzs-wrap kzs-ult"><div class="kzs-fig" data-show="ultimate" aria-label="👑 AURORA × BABYBUMP ULTIMATE"></div><figcaption data-i18n="p_u_cap">Thoát vùng bão: AURORA phát 1st BREAK với kế hoạch chốt 60% tại 1R, BabyBump nhồi thêm B1 cùng chiều.</figcaption></figure>
+          <ul>
+            <li data-i18n="p_u_1">Một script gồm trọn AURORA PRO (Break, SUNNY, SMC, Pullback) và BABYBUMP (Setup 1–4)</li>
+            <li data-i18n="p_u_2">Chung một bộ lọc mây bão và hai đường Stop cho mọi setup</li>
+            <li data-i18n="p_u_3">Quản lý lệnh thống nhất: 60% tại 1R, phần còn lại theo cách AURORA, thoát sớm ở T-SL2</li>
+            <li data-i18n="p_u_4">4 chế độ: Ultimate, BabyBump Scalper, AURORA Trend Master, Custom</li>
+          </ul>
+          <div class="suite-cta">
+            <a class="btn ghost" data-link="ultimate" href="#" data-i18n="p_u_c1">Xem ULTIMATE</a>
+            <a class="btn ghost" data-link="ultimateGuide" href="#" data-i18n="p_u_c2">Hướng dẫn</a>
+          </div>
+        </article>
+      </div>
+      <div class="suite-elite">
+        <p data-i18n="p_e_txt"><b>AURORA Elite</b> · đang phát triển: Footprint, Delta, Imbalance, POC và Value Area cho trader Futures và Order Flow. Có thể cần gói TradingView Premium / Ultimate.</p>
+        <a class="btn ghost" data-link="telegram" href="https://t.me/kenvinhoang" rel="noopener" target="_blank" data-i18n="p_e_cta">Đăng ký danh sách chờ</a>
       </div>
     </div>
   </section>
@@ -2725,6 +2758,12 @@ html.kz-motion .rv.in { opacity: 1; transform: none; transition: opacity 0.6s cu
 /* 1. Centralized Ecosystem Links */
 const LINKS = {
   auroraPro: 'https://aurora.kenvinzone.com/pro/',
+  auroraGuide: 'https://aurora.kenvinzone.com/huong-dan.html',
+  auroraProGuide: 'https://aurora.kenvinzone.com/pro/huong-dan.html',
+  babybump: 'https://babybump.kenvinzone.com/',
+  babybumpGuide: 'https://babybump.kenvinzone.com/huong-dan.html',
+  ultimate: 'https://ultimate.kenvinzone.com/',
+  ultimateGuide: 'https://ultimate.kenvinzone.com/huong-dan.html',
   aurora: 'https://aurora.kenvinzone.com/',
   vnindex: 'https://vnindex.kenvinzone.com/',
   marketBias: 'https://bias.kenvinzone.com/',
@@ -3052,7 +3091,48 @@ const I18N_EN = {
  "k229": "Technical · Quality · Macro · Cross-Market · Event",
  "k230": "Every entry paired with F-SL invalidation &amp; 2 TP targets",
  "k231": "Raw market noise", "k232": "5-layer structure", "k233": "STATE:",
- "k234": "SELECT YOUR TRADING MARKET", "k235": "252-SESSION Z-SCORE NORMALIZATION (CONCEPT)"
+ "k234": "SELECT YOUR TRADING MARKET", "k235": "252-SESSION Z-SCORE NORMALIZATION (CONCEPT)",
+ "p_title": "The KenvinZone indicator suite for TradingView",
+ "p_intro": "Four invite-only indicators for four ways to trade: trend following, SMC structure, scale-in scalping, or everything in one script. Every signal comes with a trade plan, and the built-in statistics let you verify it on the symbols you trade.",
+ "p_s_st": "Live",
+ "p_s_for": "For day-to-day traders starting with a rule-based system",
+ "p_s_cap": "1st BREAK BUY: highlighted candle, plan drawn at the close, TP1 then TP2 = +1.5R.",
+ "p_s_1": "Kenvin Super Trailing line and Kenvin Cloud define the trend",
+ "p_s_2": "1st / 2nd BREAK and SUNNY setups, plus Grade A / B Smart signals",
+ "p_s_3": "Ready-made trade plan: Entry, F-SL, TP1, TP2",
+ "p_s_4": "Pullback Entry for long Break candles, R-based statistics dashboard",
+ "p_s_c1": "See Standard",
+ "p_s_c2": "User guide",
+ "p_p_st": "Flagship",
+ "p_p_for": "For experienced traders and funded accounts",
+ "p_p_cap": "A 1st Break after a liquidity sweep (💎), then price returns to the FVG and fires 🔁 SMC RETEST.",
+ "p_p_1": "Everything in Standard, plus 3 with-trend SMC setups: RETEST, SWEEP + MSS, IFVG",
+ "p_p_2": "Multi-layer scoring: Base Score, Setup Quality, Tier 3 order flow",
+ "p_p_3": "Market Preset × Trading Style × Entry Filter Profile, 25% Runner after TP2",
+ "p_p_4": "Strategy Validator to test results after costs",
+ "p_p_c1": "Explore AURORA Pro",
+ "p_p_c2": "User guide",
+ "p_b_st": "Live",
+ "p_b_for": "For scalpers, prop-firm and futures traders",
+ "p_b_cap": "The grey storm zone blocks signals (⛔). In clear sky: B1, B2·3 then BUY scale in; ✕ is a guard-line exit.",
+ "p_b_1": "Kumo cloud between 2 Trailing lines: the ⛈ storm zone blocks every signal in a range",
+ "p_b_2": "4 Setups to scale in with the trend (DUAL-1234), one position per Setup",
+ "p_b_3": "T-SL2 guard line: early ✕ exit when a candle closes back through it",
+ "p_b_4": "TP1 takes 60% off at 1R, then SL moves to breakeven",
+ "p_b_c1": "See BABYBUMP",
+ "p_b_c2": "User guide",
+ "p_u_st": "All-in-one",
+ "p_u_for": "For traders who want trend trading and scalping in one indicator",
+ "p_u_cap": "Out of the storm: AURORA fires a 1st BREAK with 60% off at 1R, and BabyBump adds a same-side B1.",
+ "p_u_1": "One script with all of AURORA PRO (Break, SUNNY, SMC, Pullback) and BABYBUMP (Setups 1–4)",
+ "p_u_2": "One storm-cloud filter and two stop lines shared by every setup",
+ "p_u_3": "One management model: 60% at 1R, the rest managed the AURORA way, early exit on T-SL2",
+ "p_u_4": "4 modes: Ultimate, BabyBump Scalper, AURORA Trend Master, Custom",
+ "p_u_c1": "See ULTIMATE",
+ "p_u_c2": "User guide",
+ "p_e_txt": "<b>AURORA Elite</b> · in development: Footprint, Delta, Imbalance, POC and Value Area for futures and order-flow traders. May require TradingView Premium / Ultimate.",
+ "p_e_cta": "Join the waitlist",
+ "p_nav": "Indicators"
 };
 
 (() => {
@@ -4656,5 +4736,6 @@ function mockShot(device, sym, seed) {
   }
 })();
 </script>
+<script defer src="assets/kz-showcase.js?v=1"></script>
 </body>
 </html>
