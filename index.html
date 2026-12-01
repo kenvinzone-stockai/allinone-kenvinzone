@@ -1908,7 +1908,7 @@ html.kz-motion .rv.in { opacity: 1; transform: none; transition: opacity 0.6s cu
   .rv { opacity: 1 !important; transform: none !important; }
 }
 </style>
-<link href="assets/kz-showcase.css?v=1" rel="stylesheet"/>
+<link href="assets/kz-showcase.css?v=2" rel="stylesheet"/>
 </head>
 <body>
 <canvas aria-hidden="true" id="webgl-monolith"></canvas>
@@ -2410,13 +2410,13 @@ html.kz-motion .rv.in { opacity: 1; transform: none; transition: opacity 0.6s cu
       <div class="sec-head-plate">
         <div class="coord-bar">
           <span><b>ACT 05 // 07</b> · <span data-i18n="k226">Khác biệt cốt lõi</span> — <span data-i18n="k225">Lớp dữ liệu phía sau AURORA</span></span>
-          <span>FRED · CFTC COT · SPDR GOLD · 252D Z-SCORE</span>
+          <span>FRED · CFTC COT · SPDR GOLD · CBOE · 252D Z-SCORE</span>
         </div>
 
         <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap">
           <div>
             <h2 class="sec-title" data-i18n="k189" id="moat-title">Vì sao AURORA cần thêm một lớp dữ liệu vĩ mô?</h2>
-            <p class="sec-intro" data-i18n="k190">Chỉ báo trên TradingView chỉ thấy những gì có trên biểu đồ giá. KenvinZone đang xây dựng Market Bias Platform, một hệ thống riêng thu thập dữ liệu vĩ mô và vị thế dòng tiền lớn mỗi ngày, để bạn biết bối cảnh trước khi vào lệnh.</p>
+            <p class="sec-intro" data-i18n="k190">Chỉ báo trên TradingView chỉ thấy những gì có trên biểu đồ giá. Market Bias Platform đã vận hành tại bias.kenvinzone.com: mỗi ngày tự thu thập dữ liệu vĩ mô và vị thế dòng tiền lớn, chấm điểm Bias để bạn biết bối cảnh trước khi vào lệnh.</p>
           </div>
           <a class="btn ghost sm" data-i18n="k191" data-mbp-cta="" href="https://t.me/kenvinhoang" rel="noopener" target="_blank">Nhận thông báo khi ra mắt</a>
         </div>
@@ -2444,9 +2444,9 @@ html.kz-motion .rv.in { opacity: 1; transform: none; transition: opacity 0.6s cu
             <h3 data-i18n="k203" style="margin:0;color:var(--gold)">Market Bias Platform</h3>
             <span class="st dev" data-i18n="k223" data-mbp-status="">Sắp ra mắt</span>
           </div>
-          <p data-i18n="k204" style="margin:0;color:var(--text2);font-size:14.5px">AURORA lo phần thực thi trên biểu đồ. Market Bias Platform bổ sung bối cảnh: chấm điểm Bias cho Vàng, Nasdaq và S&amp;P 500 từ 8 nhóm dữ liệu vĩ mô.</p>
+          <p data-i18n="k204" style="margin:0;color:var(--text2);font-size:14.5px">AURORA lo phần thực thi trên biểu đồ. Market Bias Platform bổ sung bối cảnh: điểm Bias Tuần và Ngày cho Vàng, Nasdaq và S&amp;P 500 trên thang −100 → +100, kèm biên Gamma (Put Wall, Call Wall, Gamma Flip) và gợi ý hành động mỗi ngày.</p>
           <ul>
-            <li><span aria-hidden="true" class="good-i">✓</span><div><strong data-i18n="k205">Dữ liệu từ nguồn chính thức:</strong> <span data-i18n="k206">FRED (Fed St. Louis), báo cáo CFTC COT và số liệu lưu ký vàng của SPDR Gold Trust.</span></div></li>
+            <li><span aria-hidden="true" class="good-i">✓</span><div><strong data-i18n="k205">Dữ liệu từ nguồn chính thức:</strong> <span data-i18n="k206">FRED (Fed St. Louis), báo cáo CFTC COT, số liệu lưu ký vàng của SPDR Gold Trust và dữ liệu CBOE.</span></div></li>
             <li><span aria-hidden="true" class="good-i">✓</span><div><strong data-i18n="k207">Điểm số bằng toán học:</strong> <span data-i18n="k208">Mỗi chỉ báo được chuẩn hóa Z-score theo 252 phiên. AI chỉ viết phần diễn giải, không tham gia chấm điểm.</span></div></li>
             <li><span aria-hidden="true" class="good-i">✓</span><div><strong data-i18n="k209">Quy trình đề xuất:</strong> <span data-i18n="k210">Xem điểm Bias trước khi vào lệnh theo AURORA và ưu tiên setup cùng chiều Bias. AURORA hiện chưa tự đọc điểm Bias; phần tích hợp đang được nghiên cứu.</span></div></li>
             <li><span aria-hidden="true" class="good-i">✓</span><div><strong data-i18n="k211">Minh bạch về giới hạn:</strong> <span data-i18n="k212">Bias là bối cảnh, không phải tín hiệu vào lệnh. Hiệu quả khi kết hợp với AURORA đang được kiểm chứng trên dữ liệu lịch sử trước khi công bố.</span></div></li>
@@ -2622,6 +2622,8 @@ html.kz-motion .rv.in { opacity: 1; transform: none; transition: opacity 0.6s cu
         <div class="obs-other">
           <h3 data-i18n="k162" style="margin:0 0 14px;font-size:18px;font-weight:800">Dự án khác</h3>
           <ul class="res-list">
+            <li><div class="top"><a data-link="prop" href="https://prop.kenvinzone.com/">🏆 Prop Hub</a><span class="st on" data-i18n="k32">Đang vận hành</span></div><p data-i18n="p_l_prop">Tra cứu rule thi quỹ Futures (Bulenox, Earn2Trade, Topstep, FTMO), tính Consistency Rule, chi phí thực tế và mã giảm giá.</p></li>
+            <li><div class="top"><a data-link="autovideo" href="https://autovideo.kenvinzone.com/">🎬 AutoVideo</a><span class="st on" data-i18n="k32">Đang vận hành</span></div><p data-i18n="p_l_av">Dịch vụ thiết lập trọn gói kênh video tự động mỗi ngày trên đám mây, không cần biết AI hay máy tính mạnh.</p></li>
             <li><div class="top"><a data-link="aiNews" href="https://ainews.kenvinzone.com/">AI News</a><span class="st lab">Labs</span></div><p data-i18n="k163">Tin thị trường được tóm tắt bằng AI.</p></li>
             <li><div class="top"><a data-link="aiClass" href="https://aiclass.kenvinzone.com/">AI Class</a><span class="st lab" data-i18n="k164">Giáo dục</span></div><p data-i18n="k165">Lớp học AI cho học sinh lớp 5 đến lớp 9.</p></li>
           </ul>
@@ -2726,27 +2728,40 @@ html.kz-motion .rv.in { opacity: 1; transform: none; transition: opacity 0.6s cu
 <dialog aria-label="Bảng điều hướng nhanh" class="cmd-modal" id="cmdModal">
   <div class="cmd-head">
     <span class="mono" style="color:var(--cyan);font-weight:800">&gt;_</span>
-    <input id="cmdInput" placeholder="Tìm nhanh thị trường, AURORA Pro, Z-Score, VNINDEX, Telegram..." type="text"/>
+    <input id="cmdInput" placeholder="Tìm nhanh: AURORA, BABYBUMP, ULTIMATE, Bias, Prop, AutoVideo..." type="text"/>
     <button class="btn ghost sm" id="cmdClose" type="button">ESC</button>
   </div>
   <ul class="cmd-list" id="cmdList">
-    <li><a data-link="auroraPro" href="https://aurora.kenvinzone.com/pro/"><span>🚀 Mở AURORA Pro (Flagship)</span><small>aurora.kenvinzone.com/pro</small></a></li>
-    <li><a data-link="aurora" href="https://aurora.kenvinzone.com/"><span>📐 Mở AURORA Standard</span><small>aurora.kenvinzone.com</small></a></li>
-    <li><a href="#stock"><span>📈 Thị trường Chứng khoán (HoSE / Global)</span><small>/#stock</small></a></li>
-    <li><a href="#cfd"><span>🟡 Thị trường CFD (XAUUSD / NAS100 / US30)</span><small>/#cfd</small></a></li>
-    <li><a href="#futures"><span>🏛 Thị trường CME / COMEX Futures (NQ / ES / GC)</span><small>/#futures</small></a></li>
-    <li><a href="#forex"><span>💱 Thị trường Forex (EURUSD / GBPUSD / USDJPY)</span><small>/#forex</small></a></li>
-    <li><a href="#crypto"><span>🪙 Thị trường Crypto (Spot &amp; Perpetual)</span><small>/#crypto</small></a></li>
-    <li><a href="#ha-tang-dinh-luong"><span>🏛️ Market Bias Platform &amp; Z-Score 252 Phiên</span><small>#ha-tang-dinh-luong</small></a></li>
-    <li><a data-link="vnindex" href="https://vnindex.kenvinzone.com/"><span>📊 VNINDEX Intelligence</span><small>vnindex.kenvinzone.com</small></a></li>
-    <li><a data-link="xaunas" href="https://xaunas.kenvinzone.com/"><span>⚡ Gold &amp; US100 Quant</span><small>xaunas.kenvinzone.com</small></a></li>
-    <li><a data-link="goldNasdaq" href="https://gold-nasdaq.kenvinzone.com/"><span>📑 Gold / Nasdaq Strategy Desk</span><small>gold-nasdaq.kenvinzone.com</small></a></li>
-    <li><a data-link="ecosystem" href="https://ecosystem.kenvinzone.com/"><span>🌌 Quantum Observatory (Ecosystem Map)</span><small>ecosystem.kenvinzone.com</small></a></li>
-    <li><a data-link="telegram" href="https://t.me/kenvinhoang" rel="noopener" target="_blank"><span>💬 Liên hệ Telegram @kenvinhoang</span><small>t.me/kenvinhoang</small></a></li>
+    <li data-kw="smc retest sweep ifvg runner indicator chi bao"><a data-link="auroraPro" href="https://aurora.kenvinzone.com/pro/"><span>🚀 AURORA Pro · bản chủ lực</span><small>aurora.kenvinzone.com/pro</small></a></li>
+    <li data-kw="break sunny smart indicator chi bao"><a data-link="aurora" href="https://aurora.kenvinzone.com/"><span>📐 AURORA Standard</span><small>aurora.kenvinzone.com</small></a></li>
+    <li data-kw="scalp kumo storm bao prop firm nhoi lenh setup 1234"><a data-link="babybump" href="https://babybump.kenvinzone.com/"><span>⚡ BABYBUMP1234 CLOUD · Scalper</span><small>babybump.kenvinzone.com</small></a></li>
+    <li data-kw="hop nhat all in one flagship"><a data-link="ultimate" href="https://ultimate.kenvinzone.com/"><span>👑 AURORA × BABYBUMP ULTIMATE</span><small>ultimate.kenvinzone.com</small></a></li>
+    <li data-kw="standard pro babybump ultimate elite gia bang"><a href="#aurora"><span>🧩 So sánh 4 chỉ báo</span><small>#aurora</small></a></li>
+    <li data-kw="guide huong dan"><a data-link="auroraGuide" href="https://aurora.kenvinzone.com/huong-dan.html"><span>📘 Hướng dẫn AURORA Standard</span><small>aurora…/huong-dan.html</small></a></li>
+    <li data-kw="guide huong dan smc"><a data-link="auroraProGuide" href="https://aurora.kenvinzone.com/pro/huong-dan.html"><span>📘 Hướng dẫn AURORA Pro</span><small>aurora…/pro/huong-dan.html</small></a></li>
+    <li data-kw="guide huong dan"><a data-link="babybumpGuide" href="https://babybump.kenvinzone.com/huong-dan.html"><span>📘 Hướng dẫn BABYBUMP</span><small>babybump…/huong-dan.html</small></a></li>
+    <li data-kw="guide huong dan"><a data-link="ultimateGuide" href="https://ultimate.kenvinzone.com/huong-dan.html"><span>📘 Hướng dẫn ULTIMATE</span><small>ultimate…/huong-dan.html</small></a></li>
+    <li data-kw="macro vi mo z-score gamma put call wall vang nasdaq sp500"><a data-link="marketBias" href="https://bias.kenvinzone.com/"><span>🧭 Market Bias Platform · Bias Ngày / Tuần, Gamma</span><small>bias.kenvinzone.com</small></a></li>
+    <li data-kw="prop firm quy futures coupon ma giam gia"><a data-link="prop" href="https://prop.kenvinzone.com/"><span>🏆 Prop Hub · rule quỹ Bulenox, Earn2Trade, Topstep, FTMO</span><small>prop.kenvinzone.com</small></a></li>
+    <li data-kw="video tu dong tiktok youtube shorts"><a data-link="autovideo" href="https://autovideo.kenvinzone.com/"><span>🎬 AutoVideo · kênh video tự động mỗi ngày</span><small>autovideo.kenvinzone.com</small></a></li>
+    <li data-kw="co phieu stock"><a href="#stock"><span>📈 Thị trường Chứng khoán (HoSE / Global)</span><small>/#stock</small></a></li>
+    <li data-kw="vang gold"><a href="#cfd"><span>🟡 Thị trường CFD (XAUUSD / NAS100 / US30)</span><small>/#cfd</small></a></li>
+    <li data-kw="futures"><a href="#futures"><span>🏛 Thị trường CME / COMEX Futures (NQ / ES / GC)</span><small>/#futures</small></a></li>
+    <li data-kw="ngoai hoi fx"><a href="#forex"><span>💱 Thị trường Forex (EURUSD / GBPUSD / USDJPY)</span><small>/#forex</small></a></li>
+    <li data-kw="btc eth"><a href="#crypto"><span>🪙 Thị trường Crypto (Spot &amp; Perpetual)</span><small>/#crypto</small></a></li>
+    <li data-kw="chung khoan viet nam hose"><a data-link="vnindex" href="https://vnindex.kenvinzone.com/"><span>📊 VNINDEX Intelligence</span><small>vnindex.kenvinzone.com</small></a></li>
+    <li data-kw="vang nasdaq"><a data-link="xaunas" href="https://xaunas.kenvinzone.com/"><span>⚡ Gold &amp; US100 Quant</span><small>xaunas.kenvinzone.com</small></a></li>
+    <li data-kw="bao cao report"><a data-link="goldNasdaq" href="https://gold-nasdaq.kenvinzone.com/"><span>📑 Gold / Nasdaq Strategy Desk</span><small>gold-nasdaq.kenvinzone.com</small></a></li>
+    <li data-kw="fx"><a data-link="forexIndex" href="https://forex-index.kenvinzone.com/"><span>💹 Forex Intelligence</span><small>forex-index.kenvinzone.com</small></a></li>
+    <li data-kw="btc"><a data-link="cryptoIndex" href="https://crypto-index.kenvinzone.com/"><span>🪙 Crypto Intelligence</span><small>crypto-index.kenvinzone.com</small></a></li>
+    <li data-kw="thu vien hoc kien thuc"><a href="/library/"><span>📚 Trading Library · kiến thức giao dịch</span><small>kenvinzone.com/library</small></a></li>
+    <li data-kw="he sinh thai"><a data-link="ecosystem" href="https://ecosystem.kenvinzone.com/"><span>🌌 Quantum Observatory (Ecosystem Map)</span><small>ecosystem.kenvinzone.com</small></a></li>
+    <li data-kw="lien he support"><a data-link="telegram" href="https://t.me/kenvinhoang" rel="noopener" target="_blank"><span>💬 Liên hệ Telegram @kenvinhoang</span><small>t.me/kenvinhoang</small></a></li>
   </ul>
 </dialog>
 
 <!-- Progressive Enhancement: GSAP 3 + Three.js r128 (100% functional offline) -->
+<script src="assets/kz-showcase.js?v=2"></script>
 <script defer="" src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script defer="" src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 
@@ -2774,6 +2789,8 @@ const LINKS = {
   tradingtool: 'https://tradingtool.kenvinzone.com/',
   ecosystem: 'https://ecosystem.kenvinzone.com/',
   telegram: 'https://t.me/kenvinhoang',
+  prop: 'https://prop.kenvinzone.com/',
+  autovideo: 'https://autovideo.kenvinzone.com/',
   aiNews: 'https://ainews.kenvinzone.com/',
   aiClass: 'https://aiclass.kenvinzone.com/'
 };
@@ -2804,7 +2821,7 @@ document.querySelectorAll('a[href^="http"]').forEach(a => {
 });
 
 /* 2. Market Bias Platform Launch Switch */
-const MBP_LIVE = false;
+const MBP_LIVE = true;
 if (MBP_LIVE) {
   document.querySelectorAll('[data-mbp-link]').forEach(a => { a.href = LINKS.marketBias; });
   document.querySelectorAll('[data-mbp-status]').forEach(sp => { sp.className = 'st on'; sp.dataset.i18n = 'k32'; sp.textContent = 'Đang vận hành'; });
@@ -2845,7 +2862,8 @@ if (MBP_LIVE) {
   if (cmdInput) {
     cmdInput.addEventListener('input', () => {
       const q = cmdInput.value.trim().toLowerCase();
-      cmdItems.forEach(li => { li.hidden = q && !li.textContent.toLowerCase().includes(q); });
+      const nq = q.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+      cmdItems.forEach(li => { const t = (li.textContent + ' ' + (li.dataset.kw || '')).toLowerCase(); const nt = t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd'); li.hidden = q && !t.includes(q) && !nt.includes(nq); });
     });
   }
   document.addEventListener('keydown', e => {
@@ -3066,7 +3084,7 @@ const I18N_EN = {
  "k181": "AURORA for Forex", "k182": "AURORA for CFDs", "k183": "AURORA for Crypto",
  "k184": "Real interface", "k185": "Desktop", "k186": "Mobile", "k187": "Quant Engine",
  "k189": "Why does AURORA need a macro data layer?",
- "k190": "Indicators on TradingView only see what is on the price chart. KenvinZone is building the Market Bias Platform, a separate system that collects macro data and large-player positioning every day, so you know the context before you trade.",
+ "k190": "A TradingView indicator only sees what is on the price chart. Market Bias Platform is now live at bias.kenvinzone.com: every day it collects macro data and large-player positioning and scores the Bias, so you know the backdrop before you trade.",
  "k191": "Get notified at launch", "k192": "Chart-only indicators",
  "k193": "Most indicators, free or paid, only use the price and volume shown on the chart.",
  "k194": "No view of liquidity:", "k195": "They cannot see whether the Fed is adding or draining liquidity, or where real yields are heading.",
@@ -3074,8 +3092,8 @@ const I18N_EN = {
  "k198": "Hard to verify:", "k199": "Many tools do not disclose their inputs, so you cannot tell what a signal is based on.",
  "k200": "Broker volume:", "k201": "Forex/CFD broker tick volume does not reflect real exchange-traded volume.",
  "k202": "The KenvinZone approach", "k203": "Market Bias Platform",
- "k204": "AURORA handles execution on the chart. The Market Bias Platform adds context: Bias scores for Gold, Nasdaq and the S&amp;P 500 from 8 groups of macro data.",
- "k205": "Official data sources:", "k206": "FRED (St. Louis Fed), CFTC COT reports and gold holdings published by SPDR Gold Trust.",
+ "k204": "AURORA handles execution on the chart. Market Bias Platform adds the backdrop: Weekly and Daily Bias scores for Gold, Nasdaq and the S&amp;P 500 on a −100 → +100 scale, plus Gamma levels (Put Wall, Call Wall, Gamma Flip) and a daily action playbook.",
+ "k205": "Official data sources:", "k206": "FRED (St. Louis Fed), CFTC COT reports, SPDR Gold Trust holdings and CBOE data.",
  "k207": "Scores computed by math:", "k208": "Each indicator is normalised with a 252-session Z-score. AI only writes the commentary and never takes part in scoring.",
  "k209": "Suggested workflow:", "k210": "Check the Bias score before taking an AURORA setup and favour setups in the same direction. AURORA does not read the Bias score yet; integration is being researched.",
  "k211": "Clear about limits:", "k212": "Bias is context, not an entry signal. Its effect when combined with AURORA is being tested on historical data before any results are published.",
@@ -3132,7 +3150,9 @@ const I18N_EN = {
  "p_u_c2": "User guide",
  "p_e_txt": "<b>AURORA Elite</b> · in development: Footprint, Delta, Imbalance, POC and Value Area for futures and order-flow traders. May require TradingView Premium / Ultimate.",
  "p_e_cta": "Join the waitlist",
- "p_nav": "Indicators"
+ "p_nav": "Indicators",
+ "p_l_prop": "Futures prop-firm rules (Bulenox, Earn2Trade, Topstep, FTMO), Consistency Rule calculator, real costs and discount codes.",
+ "p_l_av": "A done-for-you, cloud-based daily automated video channel, no AI skills or powerful computer needed."
 };
 
 (() => {
@@ -4288,63 +4308,61 @@ const I18N_EN = {
 /* 11. Real Interface Carousel & XML-Safe Procedural TradingView Terminal (mockShot) */
 const SHOTS = {
   stock: {
-    pc:     [ { src: 'assets/shots/stock-pc-1.webp',  vi: 'Kế hoạch lệnh và Dashboard trên cổ phiếu', en: 'Trade plan and dashboard on a stock chart', sym: 'FPT · D1' },
-              { src: 'assets/shots/stock-pc-2.webp',  vi: 'Thống kê kết quả theo từng setup',          en: 'Results by setup type',                    sym: 'VNM · H4' } ],
-    mobile: [ { src: 'assets/shots/stock-mb-1.webp',  vi: 'Bảng LIVE trên điện thoại',                 en: 'LIVE panel on mobile',                     sym: 'FPT · D1' },
-              { src: 'assets/shots/stock-mb-2.webp',  vi: 'Cảnh báo tín hiệu qua TradingView',         en: 'Signal alert via TradingView',             sym: 'HPG · D1' } ]
+    pc:     [ { show: 'standard', vi: 'AURORA Standard trên cổ phiếu: 1st BREAK BUY, kế hoạch lệnh, chạm TP1 rồi TP2', en: 'AURORA Standard on a stock: 1st BREAK BUY, trade plan, TP1 then TP2', sym: 'FPT · D1' },
+              { show: 'sunny',    vi: 'SUNNY: vào lệnh tiếp diễn sau nhịp điều chỉnh, chỉ chiều mua', en: 'SUNNY: continuation entry after a pullback, long only', sym: 'VNM · H4' } ],
+    mobile: [ { show: 'standard', vi: 'Kế hoạch lệnh trên điện thoại', en: 'Trade plan on mobile', sym: 'FPT · D1' },
+              { show: 'pullback', vi: 'Pullback Entry cho nến Break dài', en: 'Pullback Entry for a long Break candle', sym: 'HPG · D1' } ]
   },
   cfd: {
-    pc:     [ { src: 'assets/shots/cfd-pc-1.webp',    vi: 'XAUUSD với khối lượng tham chiếu từ COMEX', en: 'XAUUSD with COMEX reference volume',       sym: 'XAUUSD · M15' },
-              { src: 'assets/shots/cfd-pc-2.webp',    vi: 'NAS100 và thống kê theo phiên',             en: 'NAS100 with session statistics',           sym: 'NAS100 · H1' } ],
-    mobile: [ { src: 'assets/shots/cfd-mb-1.webp',    vi: 'Theo dõi vàng trên điện thoại',              en: 'Tracking gold on mobile',                  sym: 'XAUUSD · M15' },
-              { src: 'assets/shots/cfd-mb-2.webp',    vi: 'Thẻ chi tiết kế hoạch lệnh',                en: 'Trade plan detail card',                   sym: 'US30 · M15' } ]
+    pc:     [ { show: 'sweep',    vi: 'XAUUSD: setup SMC SWEEP + MSS trên AURORA Pro', en: 'XAUUSD: SMC SWEEP + MSS setup on AURORA Pro', sym: 'XAUUSD · M15' },
+              { show: 'ultimate', vi: 'NAS100: ULTIMATE thoát vùng bão, 1st BREAK và BabyBump cùng chiều', en: 'NAS100: ULTIMATE leaves the storm, 1st BREAK plus a same-side BabyBump', sym: 'NAS100 · M5' } ],
+    mobile: [ { show: 'babybump', vi: 'Scalping vàng với BABYBUMP: vùng bão khóa tín hiệu', en: 'Scalping gold with BABYBUMP: the storm zone blocks signals', sym: 'XAUUSD · M1' },
+              { show: 'pullback', vi: 'Chờ hồi 50% thay vì đuổi nến Break dài', en: 'Waiting for a 50% pullback instead of chasing', sym: 'US30 · M15' } ]
   },
   fut: {
-    pc:     [ { src: 'assets/shots/fut-pc-1.webp',    vi: 'Hợp đồng NQ với setup cấu trúc thị trường', en: 'NQ futures with market-structure setups',  sym: 'NQ1! · M5' },
-              { src: 'assets/shots/fut-pc-2.webp',    vi: 'Cài đặt cho tài khoản quỹ Prop Firm',       en: 'Prop-firm account settings',               sym: 'GC1! · M15' } ],
-    mobile: [ { src: 'assets/shots/fut-mb-1.webp',    vi: 'Lệnh đang chạy trên điện thoại',            en: 'Open trade on mobile',                     sym: 'ES1! · M5' },
-              { src: 'assets/shots/fut-mb-2.webp',    vi: 'Bảng điều kiện vào lệnh',                   en: 'Entry checklist panel',                    sym: 'CL1! · M15' } ]
+    pc:     [ { show: 'pro',      vi: 'NQ: 1st BREAK rồi SMC RETEST vào vùng FVG trên AURORA Pro', en: 'NQ: 1st BREAK then an SMC RETEST into the FVG on AURORA Pro', sym: 'NQ1! · M5' },
+              { show: 'babybump', vi: 'Thi quỹ Futures với BABYBUMP: nhồi lệnh, thoát sớm ở Guard line', en: 'Futures prop firm with BABYBUMP: scale in, early guard-line exits', sym: 'GC1! · M1' } ],
+    mobile: [ { show: 'ultimate', vi: 'ULTIMATE: chốt 60% tại 1R, dời SL về hòa vốn', en: 'ULTIMATE: 60% off at 1R, SL to breakeven', sym: 'ES1! · M5' },
+              { show: 'sweep',    vi: 'SMC SWEEP + MSS trên điện thoại', en: 'SMC SWEEP + MSS on mobile', sym: 'CL1! · M15' } ]
   },
   fx: {
-    pc:     [ { src: 'assets/shots/fx-pc-1.webp',     vi: 'EURUSD với thống kê theo phiên',            en: 'EURUSD with session statistics',           sym: 'EURUSD · M15' },
-              { src: 'assets/shots/fx-pc-2.webp',     vi: 'Đồng thuận đa khung thời gian',             en: 'Multi-timeframe agreement',                sym: 'GBPUSD · H1' } ],
-    mobile: [ { src: 'assets/shots/fx-mb-1.webp',     vi: 'Bảng LIVE cho Forex',                       en: 'LIVE panel for Forex',                     sym: 'USDJPY · M15' },
-              { src: 'assets/shots/fx-mb-2.webp',     vi: 'Khoảng cách tới điểm kích hoạt',            en: 'Distance to trigger',                      sym: 'EURUSD · M15' } ]
+    pc:     [ { show: 'sell',     vi: 'EURUSD: 1st BREAK SELL với kế hoạch lệnh', en: 'EURUSD: 1st BREAK SELL with a trade plan', sym: 'EURUSD · M15' },
+              { show: 'standard', vi: 'GBPUSD: 1st BREAK BUY chạm TP2', en: 'GBPUSD: 1st BREAK BUY reaching TP2', sym: 'GBPUSD · H1' } ],
+    mobile: [ { show: 'sunny',    vi: 'SUNNY trên cặp tiền', en: 'SUNNY on a currency pair', sym: 'USDJPY · M15' },
+              { show: 'babybump', vi: 'Scalping Forex với BABYBUMP', en: 'Forex scalping with BABYBUMP', sym: 'EURUSD · M1' } ]
   },
   crypto: {
-    pc:     [ { src: 'assets/shots/crypto-pc-1.webp', vi: 'BTC Perpetual với Open Interest',           en: 'BTC perpetual with open interest',         sym: 'BTCUSDT.P · H1' },
-              { src: 'assets/shots/crypto-pc-2.webp', vi: 'ETH Spot ở chế độ chỉ mua',                 en: 'ETH spot in long-only mode',               sym: 'ETHUSDT · H4' } ],
-    mobile: [ { src: 'assets/shots/crypto-mb-1.webp', vi: 'Theo dõi crypto 24/7 trên điện thoại',      en: 'Tracking crypto 24/7 on mobile',           sym: 'BTCUSDT.P · H1' },
-              { src: 'assets/shots/crypto-mb-2.webp', vi: 'Thẻ chi tiết kế hoạch lệnh',                en: 'Trade plan detail card',                   sym: 'SOLUSDT.P · M15' } ]
+    pc:     [ { show: 'ultimate', vi: 'BTC Perpetual với ULTIMATE: xu hướng và scalping trên một chỉ báo', en: 'BTC perpetual with ULTIMATE: trend and scalping in one indicator', sym: 'BTCUSDT.P · H1' },
+              { show: 'standard', vi: 'ETH Spot: chỉ chiều mua với AURORA', en: 'ETH spot: long only with AURORA', sym: 'ETHUSDT · H4' } ],
+    mobile: [ { show: 'sweep',    vi: 'SMC SWEEP trên BTC Perpetual', en: 'SMC SWEEP on BTC perpetual', sym: 'BTCUSDT.P · H1' },
+              { show: 'babybump', vi: 'Scalping crypto 24/7 với BABYBUMP', en: 'Scalping crypto 24/7 with BABYBUMP', sym: 'SOLUSDT.P · M5' } ]
   }
 };
 
-function mockShot(device, sym, seed) {
+/* Khung "Giao diện thực tế": vẽ bằng cùng bộ hình minh họa của chỉ báo (assets/kz-showcase.js) */
+const SHOW_META = {
+  standard: { p: 'AURORA Standard', s: '⚡ 1st BREAK BUY A', plan: 'TP1 1R · TP2 2R', stop: 'F-SL · T-SL' },
+  sunny:    { p: 'AURORA Standard', s: '☀ SUNNY BUY', plan: 'TP1 1R · TP2 2R', stop: 'F-SL · T-SL' },
+  pullback: { p: 'AURORA Standard', s: '⏳ LIMIT 50% → Entry', plan: 'TP1 1R · TP2 2R', stop: 'F-SL · T-SL' },
+  sell:     { p: 'AURORA Standard', s: '⚡ 1st BREAK SELL B', plan: 'TP1 1R · TP2 2R', stop: 'F-SL · T-SL' },
+  pro:      { p: 'AURORA Pro', s: '🔁 SMC RETEST BUY B', plan: 'TP1 1R · TP2 2R', stop: 'F-SL (zone)' },
+  sweep:    { p: 'AURORA Pro', s: '💧 SMC SWEEP BUY', plan: 'TP1 1R · TP2 2R', stop: 'F-SL (sweep)' },
+  babybump: { p: 'BABYBUMP1234 CLOUD', s: 'B1 · B2·3 · BUY', plan: '60% @1R → BE', stop: 'T-SL1 · ✕ T-SL2' },
+  ultimate: { p: 'ULTIMATE', s: '⚡ 1st BREAK + B1', plan: '60% @1R → BE', stop: 'T-SL1 · ✕ T-SL2' }
+};
+function mockShot(device, it) {
   const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-  let r = seed * 9301 + 49297; const rnd = () => (r = (r * 9301 + 49297) % 233280) / 233280;
+  const en = document.documentElement.lang === 'en', m = SHOW_META[it.show] || SHOW_META.standard;
   const pc = device === 'pc', W = pc ? 800 : 360, H = pc ? 500 : 780;
-  const top = pc ? 36 : 110, bot = pc ? H - 36 : 455, n = pc ? 44 : 22, cw = (W - 44) / n;
-  let y = (top + bot) / 2 + 50, out = '', trail = [];
-  for (let i = 0; i < n; i++) {
-    const drift = i < n * .35 ? 2.6 : -5.1, o = y, c = Math.max(top + 22, Math.min(bot - 22, y + drift + (rnd() - .5) * 22));
-    const h = Math.min(o, c) - rnd() * 12, l = Math.max(o, c) + rnd() * 12, x = 22 + i * cw, up = c < o;
-    out += `<line x1="${(x + cw / 2).toFixed(1)}" y1="${h.toFixed(1)}" x2="${(x + cw / 2).toFixed(1)}" y2="${l.toFixed(1)}" stroke="${up ? '#34D399' : '#F43F5E'}" stroke-width="1.5"/><rect x="${(x + cw * .18).toFixed(1)}" y="${Math.min(o, c).toFixed(1)}" width="${(cw * .64).toFixed(1)}" height="${Math.max(2.5, Math.abs(c - o)).toFixed(1)}" rx="1" fill="${up ? '#34D399' : '#F43F5E'}"/>`;
-    trail.push(l + (i < n * .38 ? -54 : 22)); y = c;
+  const chart = window.KZShow ? KZShow.standalone(it.show, W, pc ? 456 : 380) : '';
+  const head = `<text x="18" y="${pc ? 24 : 70}" fill="#EDF3FC" font-family="JetBrains Mono,monospace" font-size="13" font-weight="800">${esc(it.sym)} · ${esc(m.p)}</text>`;
+  let body = chart.replace('<svg ', `<svg x="0" y="${pc ? 40 : 86}" `);
+  if (!pc) {
+    const rows = [[en ? 'Indicator' : 'Chỉ báo', m.p, '#F3BE62'], [en ? 'Signal' : 'Tín hiệu', m.s, '#38D5E7'], [en ? 'Targets' : 'Chốt lời', m.plan, '#34D399'], [en ? 'Stops' : 'Dừng lỗ', m.stop, '#F43F5E'], [en ? 'Confirmed' : 'Xác nhận', en ? 'on bar close' : 'khi nến đóng', '#8FA3BF']];
+    body += `<rect x="16" y="482" width="${W - 32}" height="270" rx="16" fill="#0B1629" stroke="#223659"/><text x="32" y="516" fill="#F3BE62" font-size="14" font-weight="800">${esc(m.p)} · ${esc(it.sym)}</text>` +
+      rows.map((row, i) => `<text x="32" y="${552 + i * 38}" fill="#8FA3BF" font-size="12">${esc(row[0])}</text><text x="${W - 32}" y="${552 + i * 38}" text-anchor="end" fill="${row[2]}" font-family="JetBrains Mono,monospace" font-size="12" font-weight="700">${esc(row[1])}</text>`).join('');
   }
-  let tp = '', last = trail[0];
-  trail.forEach((t, i) => { const v = i < n * .38 ? Math.min(last, t) : (i === Math.round(n * .38) ? t : Math.min(Math.max(last, t - 36), t)); tp += i ? ` H${(22 + i * cw).toFixed(1)} V${v.toFixed(1)}` : `M22 ${v.toFixed(1)}`; last = v; });
-  const ex = 22 + Math.round(n * .42) * cw;
-  const boxW = Math.max(60, W - ex - (pc ? 235 : 22));
-  const planBoxes = `
-    <rect x="${ex.toFixed(1)}" y="${(top + 28).toFixed(1)}" width="${boxW.toFixed(1)}" height="${((bot - top) * .22).toFixed(1)}" fill="#34D399" opacity=".12" stroke="#34D399" stroke-opacity=".45"/>
-    <rect x="${ex.toFixed(1)}" y="${(top + 28 + (bot - top) * .22).toFixed(1)}" width="${boxW.toFixed(1)}" height="${((bot - top) * .18).toFixed(1)}" fill="#38D5E7" opacity=".10" stroke="#38D5E7" stroke-opacity=".4"/>
-    <rect x="${ex.toFixed(1)}" y="${(top + 28 + (bot - top) * .40).toFixed(1)}" width="${boxW.toFixed(1)}" height="${((bot - top) * .14).toFixed(1)}" fill="#F43F5E" opacity=".13" stroke="#F43F5E" stroke-opacity=".45"/>
-    <rect x="${(ex - 4).toFixed(1)}" y="${(top + 28 + (bot - top) * .36).toFixed(1)}" width="82" height="19" rx="4" fill="#F3BE62"/><text x="${(ex + 37).toFixed(1)}" y="${(top + 41 + (bot - top) * .36).toFixed(1)}" text-anchor="middle" fill="#1E1300" font-size="9.5" font-weight="800">1st BREAK ▲</text>
-  `;
-  const panel = pc
-    ? `<rect x="${W - 218}" y="36" width="198" height="142" rx="10" fill="#0B1629" stroke="#223659"/><text x="${W - 204}" y="58" fill="#F3BE62" font-size="12" font-weight="800">AURORA PRO HUD</text>` + [['Trend','BULL 9/9','#34D399'],['Base Score','84 / 100','#38D5E7'],['Setup Qual','Grade A','#F3BE62'],['Risk F-SL','Locked 1R/2R','#34D399']].map((row, i) => `<text x="${W - 204}" y="${82 + i * 22}" fill="#8FA3BF" font-size="11">${esc(row[0])}</text><text x="${W - 34}" y="${82 + i * 22}" text-anchor="end" fill="${row[2]}" font-family="JetBrains Mono,monospace" font-size="11" font-weight="700">${esc(row[1])}</text>`).join('')
-    : `<rect x="16" y="482" width="${W - 32}" height="270" rx="16" fill="#0B1629" stroke="#223659"/><text x="32" y="516" fill="#F3BE62" font-size="14" font-weight="800">AURORA LIVE · ${esc(sym)}</text>` + [['Trend','BULLISH (8/9 TF)','#34D399'],['Setup','1st BREAK BUY','#38D5E7'],['Quality','84 · GRADE A','#F3BE62'],['Stop (F-SL)','FIXED · ≤ 4.0 ATR','#F43F5E'],['Targets','TP1 (1R) · TP2 (2R)','#34D399']].map((row, i) => `<text x="32" y="${552 + i * 38}" fill="#8FA3BF" font-size="12">${esc(row[0])}</text><text x="${W - 32}" y="${552 + i * 38}" text-anchor="end" fill="${row[2]}" font-family="JetBrains Mono,monospace" font-size="12" font-weight="700">${esc(row[1])}</text>`).join('');
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" font-family="Be Vietnam Pro,system-ui,sans-serif"><rect width="${W}" height="${H}" fill="#050B16"/>${[1,2,3,4].map(k => `<line x1="0" x2="${W}" y1="${(top + (bot - top) * k / 5).toFixed(1)}" y2="${(top + (bot - top) * k / 5).toFixed(1)}" stroke="#111F38"/>`).join('')}<text x="22" y="${pc ? 24 : 76}" fill="#EDF3FC" font-family="JetBrains Mono,monospace" font-size="${pc ? 13 : 13.5}" font-weight="800">${esc(sym)} · AURORA</text>${planBoxes}<path d="${tp}" fill="none" stroke="#38D5E7" stroke-width="2.4"/>${out}${panel}</svg>`;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" font-family="Be Vietnam Pro,system-ui,sans-serif"><rect width="${W}" height="${H}" fill="#050B16"/>${head}${body}</svg>`;
   return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
 }
 
@@ -4369,7 +4387,7 @@ function mockShot(device, sym, seed) {
         const frame = document.createElement('div'); frame.className = dev === 'pc' ? 'frame-pc' : 'frame-mb'; frame.style.position = 'relative';
         if (dev === 'pc') frame.innerHTML = '<div class="bar"><i></i><i></i><i></i></div>';
         const img = new Image(); img.decoding = 'async'; img.alt = it[L()] || '';
-        const mockUri = mockShot(dev, it.sym || mk.toUpperCase(), i + mk.length * 7 + (dev === 'pc' ? 0 : 3));
+        const mockUri = mockShot(dev, it);
         const b = document.createElement('span'); b.className = 'sh-badge'; b.textContent = L() === 'en' ? 'Illustration' : 'Minh họa';
         img.src = mockUri;
         frame.appendChild(b);
@@ -4736,6 +4754,5 @@ function mockShot(device, sym, seed) {
   }
 })();
 </script>
-<script defer src="assets/kz-showcase.js?v=1"></script>
 </body>
 </html>
