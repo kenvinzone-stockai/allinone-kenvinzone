@@ -12,6 +12,14 @@
 .suite-card.pro { border-color: var(--gold); background: linear-gradient(170deg, rgba(243,190,98,.12), var(--surface) 45%); box-shadow: 0 26px 60px -26px rgba(243,190,98,.3); }
 .suite-card.ult { border-color: rgba(167,139,250,.65); background: linear-gradient(170deg, rgba(167,139,250,.14), var(--surface) 45%, rgba(56,213,231,.06)); box-shadow: 0 26px 60px -26px rgba(167,139,250,.32); }
 .suite-card.bb { border-color: rgba(0,230,118,.4); }
+.suite-card.bbpro { border-color: rgba(232,67,95,.6); background: linear-gradient(170deg, rgba(232,67,95,.12), var(--surface) 45%); box-shadow: 0 26px 60px -26px rgba(232,67,95,.3); }
+.suite-card.ult { grid-column: 1 / -1; }
+@media (min-width: 981px) {
+  .suite-card.ult { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); column-gap: 28px; align-content: start; }
+  .suite-card.ult > :not(figure) { grid-column: 1; }
+  .suite-card.ult > figure { grid-column: 2; grid-row: 1 / span 4; margin: 0; align-self: center; }
+}
+.suite-universe { margin-top: 18px; }
 .suite-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
 .suite-name { margin: 0; font-size: 21px; font-weight: 900; letter-spacing: -.02em; line-height: 1.2; }
 .suite-name small { display: block; font: 600 11.5px/1.3 var(--font-mono); letter-spacing: .06em; color: var(--muted); margin-top: 4px; }
