@@ -4789,5 +4789,19 @@ function mockShot(device, it) {
   }
 })();
 </script>
+<!-- KZ UX: vùng chạm ≥44px trên màn cảm ứng, icon menu SVG, giảm chuyển động (UI/UX Pro Max) -->
+<style id="kz-ux">
+@media (pointer:coarse){.kz-hit::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}}
+#kzMenu,#menuBtn{font-size:0!important;display:inline-flex;align-items:center;justify-content:center}
+#kzMenu::before,#menuBtn::before{content:"";width:20px;height:20px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M4 7h16M4 12h16M4 17h16'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M4 7h16M4 12h16M4 17h16'/%3E%3C/svg%3E") center/contain no-repeat}
+#kzMenu[aria-expanded="true"]::before,#menuBtn[aria-expanded="true"]::before{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6 6 18'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6 6 18'/%3E%3C/svg%3E")}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+<script id="kz-ux-js">
+(function(){if(!matchMedia('(pointer:coarse)').matches)return;var SEL='a,button,summary,[role=button],[role=tab]';
+function run(){var els=document.querySelectorAll(SEL);for(var i=0;i<els.length;i++){var e=els[i];if(e.classList.contains('kz-hit'))continue;var r=e.getBoundingClientRect();if(!r.width||(r.width>=44&&r.height>=44))continue;var cs=getComputedStyle(e);if(cs.display==='inline'&&e.closest('p'))continue;var a=getComputedStyle(e,'::after').content;if(a&&a!=='none'&&a!=='normal')continue;if(cs.position==='static')e.style.position='relative';e.classList.add('kz-hit');}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();addEventListener('load',function(){run();setTimeout(run,1500);});
+var t;new MutationObserver(function(){clearTimeout(t);t=setTimeout(run,300);}).observe(document.documentElement,{childList:true,subtree:true});})();
+</script>
 </body>
 </html>
