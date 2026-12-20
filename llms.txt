@@ -5,7 +5,7 @@
 Last Updated: 2026-12-20
 
 ## Core Ecosystem Subdomains
-- [KenvinZone Main Hub & Trading Library](https://kenvinzone.com/): Systematic trading architecture & bilingual quantitative library (/library/ & /en/library/).
+- [KenvinZone Main Hub & Trading Library](https://kenvinzone.com/): Systematic trading architecture & bilingual quantitative library (/library/ & /en/library/), including AURORA Standard/Pro, SMC, Research Validation, and BABYBUMP Cloud & ULTIMATE V1.0 guides (/library/topic/babybump-ultimate/, /library/paths/master-babybump-ultimate/).
 - [KenvinZone Prop Firm Hub](https://prop.kenvinzone.com/): Verified Futures Prop Firm rules (Bulenox, Earn2Trade Access/TCP/GAU, Topstep), live coupons (/coupons.html), and interactive execution & payout playbooks (/strategy.html).
 - [AURORA Standard & Pro](https://aurora.kenvinzone.com/): TradingView trend-following & institutional SMC indicator suite.
 - [BABYBUMP 1234 Cloud](https://babybump.kenvinzone.com/): Dual-Trailing Kumo Cloud scalping indicator with Storm Zone filter & T-SL2 Guard.
